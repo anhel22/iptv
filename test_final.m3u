@@ -1,25 +1,19 @@
 #EXTM3U url-tvg="http://epg.one/ru2.xml.gz"
 #EXTINF:-1 group-title="Эфирные" tvg-id="146" tvg-name="Первый канал",Первый канал
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/V85KD9ALX5DHSB/7253/index.m3u8
-#EXTINF:-1 group-title="Эфирные" tvg-id="711" tvg-logo="http://epg.one/img2/711.png" tvg-name="Россия 1 FD",Россия 1 FD
-http://109.207.243.18/2/index.m3u8
 #EXTINF:-1 tvg-id="2051" group-title="Эфирные" tvg-name="Матч ТВ",Матч ТВ
 http://987a62d3.edemist.com/iptv/6QECVVUC7SQUSC/32000/index.m3u8
 #EXTINF:-1 tvg-id="2051" group-title="Эфирные" tvg-name="Матч ТВ HD orig",Матч ТВ HD orig
 http://951cfc57.edemist.com/iptv/XKDEFZYLRZADU8/32000/index.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="162" tvg-name="НТВ HD orig",НТВ HD orig
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/V85KD9ALX5DHSB/9028/index.m3u8
+https://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="427" tvg-logo="http://epg.one/img2/427.png" tvg-name="Пятый канал orig",Пятый канал orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/9096/index.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="187" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" tvg-name="Россия К",Россия К
 https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="1683" tvg-name="Россия 24",Россия 24
-https://stream.smotrim.ru/hls2/russia_24/playlist_3.m3u8
-#EXTINF:-1 group-title="Эфирные" tvg-id="1683" tvg-name="РОССИЯ 24 FD",РОССИЯ 24 FD
 https://streaming.thestream.cyou/live/30-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="740" tvg-name="Карусель",Карусель
-https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8?token=test
-#EXTINF:-1 group-title="Эфирные" tvg-id="740" tvg-logo="http://1lot.tv/ch/822.png" tvg-name="Карусель FD",Карусель FD
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="1000" tvg-name="ОТР",ОТР
 https://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8
@@ -37,8 +31,6 @@ http://ott.watch/stream/6HAPZWKKG3/138.m3u8
 https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8?token=test
 #EXTINF:-1 group-title="Эфирные" tvg-id="1003" tvg-name="Пятница",Пятница
 https://flussonic.mkpnet.ru/tv-7d5e5db805057e8f/video.m3u8
-#EXTINF:-1 group-title="Эфирные" tvg-id="405" tvg-logo="http://rafail1982.uz/logo/Звезда.png" tvg-name="ЗВЕЗДА FD",ЗВЕЗДА FD
-https://streaming.thestream.cyou/live/748-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="353" tvg-logo="http://epg.one/img2/353.png" tvg-name="ТНТ HD",ТНТ HD
 http://ott.watch/stream/6HAPZWKKG3/135.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="domashny-int" tvg-name="Домашний International",Домашний International
@@ -67,8 +59,8 @@ https://cdn-dvr.ntv.ru/Balabol/tracks-v1a1/mono.ts.m3u8
 http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/19371/index.m3u8
 #EXTINF:-1 tvg-id="6773" group-title="Эфирные" tvg-name="НТВ Беларусь BY",НТВ Беларусь BY
 http://nerkasavass.lunexas.top/iptv/R9ZYVDT2RKTLDXZWA4LP8729/19371/index.m3u8
-#EXTINF:-1 group-title="Эфирные" tvg-id="7258" tvg-name="НТВ Мир",НТВ Мир
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/CRT49UT6A7R9R9/14035/index.m3u8
+#EXTINF:-1 group-title="Эфирные" tvg-id="7258" tvg-logo="data:image/svg+xml,<svg xmlns=" tvg-name="НТВ Мир",НТВ Мир
+https://streaming.thestream.cyou/live/213-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-name="НТВ Невский",НТВ Невский
 http://foenian.otttv.pw/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/169/index.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-name="НТВ Неизвестная Россия HD",НТВ Неизвестная Россия HD
@@ -78,13 +70,13 @@ http://foenian.otttv.pw/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/167/index.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20250926/pes_live_vert.jpg" tvg-name="НТВ Пес",НТВ Пес
 https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="1753" tvg-name="НТВ Право",НТВ Право
-http://951cfc57.edemist.com/iptv/XKDEFZYLRZADU8/743/index.m3u8
+https://cdn.ntv.ru/th_pravo/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20251021/5minut_vert.jpg" tvg-name="НТВ Пять минут тишины",НТВ Пять минут тишины
 https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="ntv-svoja-igra" tvg-name="НТВ Своя игра",НТВ Своя игра
 http://foenian.otttv.pw/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/171/index.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="1754" tvg-name="НТВ Сериал orig",НТВ Сериал orig
-http://nerkasavass.lunexas.top/iptv/R9ZYVDT2RKTLDXZWA4LP8729/9147/index.m3u8
+https://cdn.ntv.ru/th_serial/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20250926/nevs_black_live3.jpg" tvg-name="НТВ Сериалы Невский",НТВ Сериалы Невский
 https://cdn-dvr.ntv.ru/Nevskiy/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="no_epg_cinema" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20250926/1st_otdel_vert_live.jpg" tvg-name="НТВ Сериалы Первый отдел",НТВ Сериалы Первый отдел
@@ -96,19 +88,17 @@ https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="no_epg_cinema" tvg-logo="https://iptvcinema.ru/channels/ntvsledveli.png" tvg-name="НТВ Следствие вели...",НТВ Следствие вели...
 https://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="1755" group-title="Эфирные" tvg-name="НТВ Стиль HD",НТВ Стиль HD
-http://b45acbaf.rossteleccom.net/iptv/R3TSHBP6MH3EEE/20037/index.m3u8
+https://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="1755" tvg-logo="http://epg.one/img2/1755.png" tvg-name="НТВ Стиль жизни orig",НТВ Стиль жизни orig
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/L7BU8TTPL73T8LQHW7MYBXZ3/20037/index.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="no_epg" tvg-name="НТВ Ты Супер!",НТВ Ты Супер!
 http://foenian.otttv.pw/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/173/index.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="2041" tvg-name="НТВ Хит orig",НТВ Хит orig
-http://178.134.1.158:8081/ntvhit/video.m3u8?token=test
+https://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-name="НТВ Шеф",НТВ Шеф
 http://foenian.otttv.pw/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/168/index.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="no_epg_sport" tvg-logo="https://mosi.ru/sites/default/files/conf/122013_Psihologia/sport-k_0.jpg" tvg-name="Первый канал HD Спорт",Первый канал HD Спорт
 https://cdn8.1internet.tv/dash-live3/streams/sport-1/sport-1.mpd
-#EXTINF:-1 group-title="Эфирные" tvg-id="4830" tvg-logo="http://epg.one/img2/4830.png" tvg-name="Первый канал Европа FD",Первый канал Европа FD
-https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="piaty-int" tvg-logo="https://i.imgur.com/KPXMa3U.png" tvg-name="Пятый канал Int.",Пятый канал Int.
 http://178.134.1.158:8081/5channel/index.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="715" tvg-logo="http://epg.cdntv.online/img/715.png" tvg-name="РЕН ТВ 7 Канал (Красноярск)",РЕН ТВ 7 Канал (Красноярск)
@@ -125,8 +115,6 @@ http://1.1usd.tv/ch853/mono.m3u8?token=1usdtv_280368.v2_0uqUHtQeGRjrMHiPXgHzjxjA
 http://s97982.cdn.ngenix.net/hls/CH_R01_ROSSIA24_HBRKRAY_MP4/variant.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="rossia-24" tvg-name="Россия 24 - ГТРК Магадан" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Россия 24 - ГТРК Магадан
 http://s20441.cdn.ngenix.net/hls/CH_R01_ROSSIA24_MGDNOBL/variant.m3u8
-#EXTINF:-1 group-title="Эфирные" tvg-name="Россия 24 International",Россия 24 International
-http://dmitry-tv.ddns.net/hls/smotrim/T2/CH_RUSSIA24_INT.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-name="Россия К HD orig_265",Россия К HD orig_265
 http://65aa3878.edemist.com/iptv/S8VNGCFUZYYPDT/32078/index.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="sts-baltic" tvg-name="СТС BALTIC",СТС BALTIC
@@ -162,7 +150,7 @@ http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/6011/index.m3u8
 #EXTINF:-1 tvg-id="2051" group-title="Региональные (Оренбург)" tvg-name="Матч ТВ +2",Матч ТВ +2
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/V85KD9ALX5DHSB/6012/index.m3u8
 #EXTINF:-1 group-title="Региональные (Оренбург)" tvg-id="162" tvg-name="НТВ +2",НТВ +2
-http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/713/index.m3u8
+https://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="187" group-title="Региональные (Оренбург)" tvg-name="Россия К +2 (Пермь)",Россия К +2 (Пермь)
 http://nerkasavass.lunexas.top/iptv/R9ZYVDT2RKTLDXZWA4LP8729/15445/index.m3u8
 #EXTINF:-1 tvg-id="1683" group-title="Региональные (Оренбург)" tvg-name="Россия 24 +2",Россия 24 +2
@@ -179,12 +167,8 @@ http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/747/index.m3u8
 http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/6015/index.m3u8
 #EXTINF:-1 group-title="Региональные (Оренбург)" tvg-id="405" tvg-name="Звезда +2",Звезда +2
 http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/739/index.m3u8
-#EXTINF:-1 group-title="Региональные (Оренбург)" tvg-id="726" tvg-logo="https://iptvx.one/picons/mir-pl2.png" tvg-name="Мир (+2) FD",Мир (+2) FD
-https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv2_2500/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Региональные (Оренбург)" tvg-id="726" tvg-name="Мир +2",Мир +2
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv2_2500/playlist.m3u8
-#EXTINF:-1 group-title="Региональные (Оренбург)" tvg-id="726" tvg-logo="http://rafail1982.uz/logo/Мир +2.png" tvg-name="Мир +2 FD",Мир +2 FD
-http://dmitry-tv.ddns.net/hls/T2/CH_MIR_2.m3u8
 #EXTINF:-1 tvg-id="897" group-title="Региональные (Оренбург)" tvg-name="Муз ТВ +2",Муз ТВ +2
 http://b8e62d1f.ottrast.com/iptv/EXX37FPRDBVR6T73V3G79T9X/32277/index.m3u8
 #EXTINF:-1 tvg-id="2079" group-title="Региональные (Оренбург)" tvg-name="5 Канал +2 (Уфа)",5 Канал +2 (Уфа)
