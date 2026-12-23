@@ -1,36 +1,18 @@
 #EXTM3U
-#EXTINF:-1 group-title="Официальные ВГТРК",Россия 1 HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",Россия 1 HD (+2)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/2/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",Россия 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",Россия Культура HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/kultura-hd/index.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",Россия Культура (+2)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/2/kultura-hd/index.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",Россия 1 Оренбург
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/orenburg/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",Россия 24 Оренбург
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/orenburg/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",Башкортостан 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",Самара 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/samara/samara24-hd/index.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",Сибирь 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",Смотрим live-01
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",Смотрим live-04
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",SMOTRIM: Россия 1 HD
+#EXTINF:-1 group-title="Официальные",SMOTRIM: Россия 1 HD
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",SMOTRIM: Россия 1 HD (+2)
+#EXTINF:-1 group-title="Официальные",SMOTRIM: Россия 1 HD (+2)
 https://live.smotrim.ru/vgtrk/2/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",SMOTRIM: Культура HD
+#EXTINF:-1 group-title="Официальные",SMOTRIM: Культура HD
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
-#EXTINF:-1 group-title="Официальные ВГТРК",SMOTRIM: Культура (+2)
+#EXTINF:-1 group-title="Официальные",SMOTRIM: Культура (+2)
 https://live.smotrim.ru/vgtrk/2/kultura-hd/index.m3u8
+#EXTINF:-1 group-title="Официальные",Смотрим live
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+#EXTINF:-1 group-title="Официальные",НТВ HD
+https://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 group-title="Официальные",Большая Азия
+https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
 #EXTINF:-1 group-title="Архив-тест" tvg-id="tnt" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-10/65/9e/659ec429122b04b1b4a4e16c08d6fb4e.jpg?width=200",ТНТ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 #EXTINF:-1 group-title="Архив-тест" tvg-id="5kanal-ru" tvg-logo="https://pic.rtbcdn.ru/video/9e/b6/9eb6d209665f8f8222fb1bd73987e1e5.jpg?width=200" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Пятый канал
