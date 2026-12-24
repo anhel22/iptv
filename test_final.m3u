@@ -71,3 +71,23 @@ http://b8e62d1f.ottrast.com/iptv/EXX37FPRDBVR6T73V3G79T9X/32277/index.m3u8
 http://iyh5mlxw.klaipedalt.org/iptv/H9APP9BNY3LCP8/15316/index.m3u8
 #EXTINF:-1 group-title="Региональные (Оренбург)" tvg-id="1322" tvg-name="СТС Love +2",СТС Love +2
 http://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
+#EXTINF:-1 group-title="Тест" tvg-id="146" tvg-name="Первый канал (DASH DVR)",Первый канал (DASH DVR)
+https://edge04.1internet.tv/dash-live3/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 group-title="Тест" tvg-name="Первый канал Спорт (DASH)",Первый канал Спорт (DASH)
+https://cdn8.1internet.tv/dash-live3/streams/sport-1/sport-1.mpd
+#EXTINF:-1 group-title="Тест" tvg-name="Kəpəz AZ (DASH)",Kəpəz AZ (DASH)
+http://85.132.78.122:8050/dashjs/stream/index.mpd
+#EXTINF:-1 group-title="Тест" tvg-name="90 is good (DASH)",90 is good (DASH)
+https://64b16f23efbee.streamlock.net/isgoodforyou/isgoodforyou/manifest_w534277613.mpd
+#EXTINF:-1 group-title="Тест" tvg-name="BBC Arabic (DASH)",BBC Arabic (DASH)
+https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd
+#EXTINF:-1 group-title="Тест" tvg-name="ERT1 (DASH)",ERT1 (DASH)
+https://ert-live.siliconweb.com/bpk-tv/ERT1/default/index.mpd
+#EXTINF:-1 group-title="Тест" tvg-name="2TV (DASH)",2TV (DASH)
+https://lnk5511.bstrm.net/live/687e3ff1679c8d4d68fab6c5/hd/manifest.mpd
+#EXTINF:-1 group-title="Тест" tvg-name="ETB1 On (DASH)",ETB1 On (DASH)
+https://cdn1.etbon.eus/etb1on/index.mpd
+#EXTINF:-1 group-title="Тест" tvg-name="TV Trwam (DASH)",TV Trwam (DASH)
+https://live-ch1.trwam.cf.insyscd.net/out/v1/b99041a282774d4a8fe84a54243af5de/trwamtv-live-ch1.mpd
+#EXTINF:-1 group-title="Тест" tvg-name="Cinemax Asia (DASH)",Cinemax Asia (DASH)
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
