@@ -24,7 +24,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8Z7ZSZ9Y6L4FDM/19404/ind
 #EXTINF:-1 group-title="Эфирные" tvg-id="2141" tvg-logo="https://epg.one/img2/2141.png" tvg-name="Спас",Спас
 https://bonusspas.mediacdn.ru/cdn/spas/playlist.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="79" tvg-logo="http://epg.one/img2/79.png" tvg-name="СТС",СТС
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8Z7ZSZ9Y6L4FDM/9000/index.m3u8
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8?version=2
 #EXTINF:-1 group-title="Эфирные" tvg-id="304" tvg-logo="http://epg.one/img/304.png" tvg-name="Домашний",Домашний
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8Z7ZSZ9Y6L4FDM/9104/index.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="698" tvg-logo="https://epg.one/img2/698.png" tvg-name="ТВ3",ТВ3
@@ -72,7 +72,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8Z7ZSZ9Y6L4FDM/15319/ind
 #EXTINF:-1 group-title="Региональные (Оренбург)" tvg-id="3016" tvg-logo="https://oktv.uz/Channels/ch_71.png" tvg-name="Пятница (Оренбург)",Пятница (Оренбург)
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8Z7ZSZ9Y6L4FDM/6018/index.m3u8
 #EXTINF:-1 group-title="Региональные (Оренбург)" tvg-id="2039" tvg-logo="https://oktv.uz/Channels/ch_82.png" tvg-name="Звезда (Оренбург)",Звезда (Оренбург)
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ZRHYWX3HESY8SCRYGTGD685D/739/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8Z7ZSZ9Y6L4FDM/739/index.m3u8
 #EXTINF:-1 group-title="Региональные (Оренбург)" tvg-id="3019" tvg-logo="https://iptvx.one/picons/mir-pl2.png" tvg-name="Мир (Оренбург)",Мир (Оренбург)
 http://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv2_2500/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="3022" tvg-logo="https://epg.one/img2/3022.png" group-title="Региональные (Оренбург)" tvg-name="ТНТ (Оренбург)",ТНТ (Оренбург)
@@ -80,7 +80,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8Z7ZSZ9Y6L4FDM/15462/ind
 #EXTINF:-1 tvg-id="897" tvg-logo="https://epg.one/img2/897.png" group-title="Региональные (Оренбург)" tvg-name="Муз ТВ (Оренбург)",Муз ТВ (Оренбург)
 http://bk1r4ly2.virelloso.top/iptv/VAU8656NGQ3EH65RVBWZ85PF/32277/index.m3u8
 #EXTINF:-1 tvg-id="2035" tvg-logo="https://epg.one/img2/2035.png" group-title="Региональные (Оренбург)" tvg-name="5 Канал (Оренбург)",5 Канал (Оренбург)
-http://4f15113b.edemist.com/iptv/S4RW42HTQT54GQ/15316/index.m3u
+http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/15316/index.m3u8
 #EXTINF:-1 group-title="Региональные (Оренбург)" tvg-id="1322" tvg-logo="http://ttvrun.one/uploads/od0ldkwYv7WfaoCfraj3ItyvVq7jDE.png" tvg-name="СТС Love (Оренбург)",СТС Love (Оренбург)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_2/variant.m3u8
 #EXTINF:-1 group-title="Архив" tvg-id="146" tvg-logo="http://epg.one/img/146.png" tvg-name="Первый канал" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Первый канал
