@@ -515,8 +515,8 @@ https://rpn3.bozztv.com/dvrfl07/ushba-rvisionclassic/tracks-v1a1/mono.m3u8
 https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmovies/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="no_epg_cinema" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" tvg-name="Retrovision Кинопанорама",Retrovision Кинопанорама
 https://rpn3.bozztv.com/dvrfl07/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2295" tvg-logo="https://epg.one/img2/2295.png" tvg-name="RT Док",RT Док
-http://b45acbaf.rossteleccom.net/iptv/R3TSHBP6MH3EEE/32085/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="2295" tvg-logo="https://abc.doas.top/picons/rtd-ru.png" tvg-name="RTД",RTД
+https://cdn-01.bonus-tv.ru/rtdoc/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-name="RuTube",RuTube
 https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=19aj8QGD4k9FmvT-D25zMA&e=2095765942
 #EXTINF:-1 group-title="Кино" tvg-id="no_epg_cinema" tvg-logo="https://kinowalk.hopto.org/web/image/294/128x128?unique=2026-05-08%2010:20:48.476425&access_token=f0316275-e888-4c81-800f-7fc162d70cba" tvg-name="RVision",RVision
@@ -5029,8 +5029,6 @@ http://213.91.179.28:8000/play/a0bw
 https://stream.rtl.lu/data/live/tele/rtlgold/1080p.m3u8
 #EXTINF:-1 group-title="Прочее" tvg-id="RTRPlaneta.ru@Asia" tvg-logo="https://i.imgur.com/T42cuYx.png" tvg-name="RTR-Planeta Asia",RTR-Planeta Asia
 https://stream.smotrim.ru/hls2/planeta_rtr_asia/playlist_4.m3u8
-#EXTINF:-1 group-title="Прочее" tvg-id="2295" tvg-logo="https://abc.doas.top/picons/rtd-ru.png" tvg-name="RTД",RTД
-https://cdn-01.bonus-tv.ru/rtdoc/index.m3u8
 #EXTINF:-1 group-title="Прочее" tvg-id="2193" tvg-logo="http://epg.cdntv.online/img/2193.png" tvg-name="RU TV Беларусь",RU TV Беларусь
 http://u.vipl.one/high/67ik3twp8x/2193.m3u8
 #EXTINF:-1 group-title="Прочее" tvg-name="Russischer Jahrmarkt",Russischer Jahrmarkt
