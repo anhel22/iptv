@@ -891,6 +891,96 @@ http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/13061/index.m3u8
 https://live.uspeh.my/8631/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 group-title="MM" tvg-id="5176" tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A4%D0%BE%D0%B1%D0%B8%D1%8F%20HD.png" tvg-name="MM Фобия",MM Фобия
 https://live.uspeh.my/8994/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 group-title="PlayX" tvg-id="2227" tvg-logo="http://epg.cdntv.online/img/2227.png" tvg-name="Play-x",Play-x
+http://u.vipl.one/high/67ik3twp8x/2227.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2220" tvg-logo="http://epg.cdntv.online/img/2220.png" tvg-name="Play-x 6 кадров",Play-x 6 кадров
+http://cdntv.online/high/x5i3aj9m7r/2220.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2223" tvg-logo="http://epg.cdntv.online/img/2223.png" tvg-name="Play-x Beast Games",Play-x Beast Games
+http://cdntv.online/high/x5i3aj9m7r/2223.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2221" tvg-logo="http://epg.cdntv.online/img/2221.png" tvg-name="Play-x music Enigmatic",Play-x music Enigmatic
+http://cdntv.online/high/x5i3aj9m7r/2221.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2218" tvg-logo="http://epg.cdntv.online/img/2218.png" tvg-name="Play-x Военная приемка",Play-x Военная приемка
+http://cdntv.online/high/x5i3aj9m7r/2218.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2217" tvg-logo="http://epg.cdntv.online/img/2217.png" tvg-name="Play-x География уральских пельменей",Play-x География уральских пельменей
+http://cdntv.online/high/x5i3aj9m7r/2217.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2229" tvg-logo="http://epg.cdntv.online/img/2229.png" tvg-name="Play-x Женский стендап",Play-x Женский стендап
+http://cdntv.online/high/x5i3aj9m7r/2229.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2260" tvg-logo="http://epg.cdntv.online/img/2260.png" tvg-name="Play-x Игра (тнт)",Play-x Игра (тнт)
+http://cdntv.online/high/x5i3aj9m7r/2260.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2219" tvg-logo="http://epg.cdntv.online/img/2219.png" tvg-name="Play-x Импровизаторы",Play-x Импровизаторы
+http://cdntv.online/high/x5i3aj9m7r/2219.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2228" tvg-logo="http://epg.cdntv.online/img/2228.png" tvg-name="Play-x Кинозал 1",Play-x Кинозал 1
+http://cdntv.online/high/x5i3aj9m7r/2228.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2245" tvg-logo="http://epg.cdntv.online/img/2245.png" tvg-name="Play-x Кинозал 10",Play-x Кинозал 10
+http://cdntv.online/high/x5i3aj9m7r/2245.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2244" tvg-logo="http://epg.cdntv.online/img/2244.png" tvg-name="Play-x Кинозал 11",Play-x Кинозал 11
+http://cdntv.online/high/x5i3aj9m7r/2244.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2240" tvg-logo="http://epg.cdntv.online/img/2240.png" tvg-name="Play-x Кинозал 12",Play-x Кинозал 12
+http://cdntv.online/high/x5i3aj9m7r/2240.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2241" tvg-logo="http://epg.cdntv.online/img/2241.png" tvg-name="Play-x Кинозал 13",Play-x Кинозал 13
+http://cdntv.online/high/x5i3aj9m7r/2241.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2242" tvg-logo="http://epg.cdntv.online/img/2242.png" tvg-name="Play-x Кинозал 14",Play-x Кинозал 14
+http://cdntv.online/high/x5i3aj9m7r/2242.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2243" tvg-logo="http://epg.cdntv.online/img/2243.png" tvg-name="Play-x Кинозал 15",Play-x Кинозал 15
+http://cdntv.online/high/x5i3aj9m7r/2243.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2246" tvg-logo="http://epg.cdntv.online/img/2246.png" tvg-name="Play-x Кинозал 16",Play-x Кинозал 16
+http://cdntv.online/high/x5i3aj9m7r/2246.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2247" tvg-logo="http://epg.cdntv.online/img/2247.png" tvg-name="Play-x Кинозал 17",Play-x Кинозал 17
+http://cdntv.online/high/x5i3aj9m7r/2247.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2248" tvg-logo="http://epg.cdntv.online/img/2248.png" tvg-name="Play-x Кинозал 18",Play-x Кинозал 18
+http://cdntv.online/high/x5i3aj9m7r/2248.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2249" tvg-logo="http://epg.cdntv.online/img/2249.png" tvg-name="Play-x Кинозал 19",Play-x Кинозал 19
+http://cdntv.online/high/x5i3aj9m7r/2249.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2232" tvg-logo="http://epg.cdntv.online/img/2232.png" tvg-name="Play-x Кинозал 2",Play-x Кинозал 2
+http://cdntv.online/high/x5i3aj9m7r/2232.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2250" tvg-logo="http://epg.cdntv.online/img/2250.png" tvg-name="Play-x Кинозал 20",Play-x Кинозал 20
+http://cdntv.online/high/x5i3aj9m7r/2250.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2251" tvg-logo="http://epg.cdntv.online/img/2251.png" tvg-name="Play-x Кинозал 21",Play-x Кинозал 21
+http://cdntv.online/high/x5i3aj9m7r/2251.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2252" tvg-logo="http://epg.cdntv.online/img/2252.png" tvg-name="Play-x Кинозал 22",Play-x Кинозал 22
+http://cdntv.online/high/x5i3aj9m7r/2252.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2230" tvg-logo="http://epg.cdntv.online/img/2230.png" tvg-name="Play-x Кинозал 23",Play-x Кинозал 23
+http://cdntv.online/high/x5i3aj9m7r/2230.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2233" tvg-logo="http://epg.cdntv.online/img/2233.png" tvg-name="Play-x Кинозал 3",Play-x Кинозал 3
+http://cdntv.online/high/x5i3aj9m7r/2233.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2234" tvg-logo="http://epg.cdntv.online/img/2234.png" tvg-name="Play-x Кинозал 4",Play-x Кинозал 4
+http://cdntv.online/high/x5i3aj9m7r/2234.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2235" tvg-logo="http://epg.cdntv.online/img/2235.png" tvg-name="Play-x Кинозал 5",Play-x Кинозал 5
+http://cdntv.online/high/x5i3aj9m7r/2235.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2236" tvg-logo="http://epg.cdntv.online/img/2236.png" tvg-name="Play-x Кинозал 6",Play-x Кинозал 6
+http://cdntv.online/high/x5i3aj9m7r/2236.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2237" tvg-logo="http://epg.cdntv.online/img/2237.png" tvg-name="Play-x Кинозал 7",Play-x Кинозал 7
+http://cdntv.online/high/x5i3aj9m7r/2237.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2238" tvg-logo="http://epg.cdntv.online/img/2238.png" tvg-name="Play-x Кинозал 8",Play-x Кинозал 8
+http://cdntv.online/high/x5i3aj9m7r/2238.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2239" tvg-logo="http://epg.cdntv.online/img/2239.png" tvg-name="Play-x Кинозал 9",Play-x Кинозал 9
+http://cdntv.online/high/x5i3aj9m7r/2239.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2222" tvg-logo="http://epg.cdntv.online/img/2222.png" tvg-name="Play-x Между нами",Play-x Между нами
+http://cdntv.online/high/x5i3aj9m7r/2222.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2255" tvg-logo="http://epg.cdntv.online/img/2255.png" tvg-name="Play-x Муз Golden Hits 90s",Play-x Муз Golden Hits 90s
+http://cdntv.online/high/x5i3aj9m7r/2255.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2256" tvg-logo="http://epg.cdntv.online/img/2256.png" tvg-name="Play-x Муз Music 80s",Play-x Муз Music 80s
+http://cdntv.online/high/x5i3aj9m7r/2256.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2259" tvg-logo="http://epg.cdntv.online/img/2259.png" tvg-name="Play-x Муз Old School Hits",Play-x Муз Old School Hits
+http://cdntv.online/high/x5i3aj9m7r/2259.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2257" tvg-logo="http://epg.cdntv.online/img/2257.png" tvg-name="Play-x Муз Rock Pop Ballads",Play-x Муз Rock Pop Ballads
+http://cdntv.online/high/x5i3aj9m7r/2257.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2254" tvg-logo="http://epg.cdntv.online/img/2254.png" tvg-name="Play-x Муз Блатной Хит",Play-x Муз Блатной Хит
+http://cdntv.online/high/x5i3aj9m7r/2254.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2258" tvg-logo="http://epg.cdntv.online/img/2258.png" tvg-name="Play-x Муз Муз Золотой век",Play-x Муз Муз Золотой век
+http://cdntv.online/high/x5i3aj9m7r/2258.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2231" tvg-logo="http://epg.cdntv.online/img/2231.png" tvg-name="Play-x Пограничный",Play-x Пограничный
+http://cdntv.online/high/x5i3aj9m7r/2231.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2224" tvg-logo="http://epg.cdntv.online/img/2224.png" tvg-name="Play-x Последний герой",Play-x Последний герой
+http://cdntv.online/high/x5i3aj9m7r/2224.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2216" tvg-logo="http://epg.cdntv.online/img/2216.png" tvg-name="Play-x Про людей и войну",Play-x Про людей и войну
+http://cdntv.online/high/x5i3aj9m7r/2216.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2225" tvg-logo="http://epg.cdntv.online/img/2225.png" tvg-name="Play-x Русская дорога",Play-x Русская дорога
+http://cdntv.online/high/x5i3aj9m7r/2225.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2215" tvg-logo="https://epg.one/img2/2215.png" tvg-name="Play-x Тайны Чапман",Play-x Тайны Чапман
+http://cdntv.online/high/x5i3aj9m7r/2215.m3u8
+#EXTINF:-1 group-title="PlayX" tvg-id="2226" tvg-logo="http://epg.cdntv.online/img/2226.png" tvg-name="Play-x Уральские пельмени",Play-x Уральские пельмени
+http://cdntv.online/high/x5i3aj9m7r/2226.m3u8
 #EXTINF:-1 group-title="Sky High" tvg-name="SKY HIGH ANIME",SKY HIGH ANIME
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/19405/index.m3u8
 #EXTINF:-1 group-title="Sky High" tvg-id="1541" tvg-logo="http://epg.cdntv.online/img/1541.png" tvg-name="Sky High Archive",Sky High Archive
@@ -1441,86 +1531,6 @@ http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/11097/index.m3u8
 http://b8e62d1f.ottrast.com/iptv/EXX37FPRDBVR6T73V3G79T9X/11096/index.m3u8
 #EXTINF:-1 tvg-id="6643" tvg-logo="https://epg.one/img2/6643.png" group-title="Кино" tvg-name="Plan_B",Plan_B
 http://nerkasavass.lunexas.top/iptv/R9ZYVDT2RKTLDXZWA4LP8729/19249/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2227" tvg-logo="http://epg.cdntv.online/img/2227.png" tvg-name="Play-x",Play-x
-http://u.vipl.one/high/67ik3twp8x/2227.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2220" tvg-logo="http://epg.cdntv.online/img/2220.png" tvg-name="Play-x 6 кадров",Play-x 6 кадров
-http://cdntv.online/high/x5i3aj9m7r/2220.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2223" tvg-logo="http://epg.cdntv.online/img/2223.png" tvg-name="Play-x Beast Games",Play-x Beast Games
-http://cdntv.online/high/x5i3aj9m7r/2223.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2218" tvg-logo="http://epg.cdntv.online/img/2218.png" tvg-name="Play-x Военная приемка",Play-x Военная приемка
-http://cdntv.online/high/x5i3aj9m7r/2218.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2217" tvg-logo="http://epg.cdntv.online/img/2217.png" tvg-name="Play-x География уральских пельменей",Play-x География уральских пельменей
-http://cdntv.online/high/x5i3aj9m7r/2217.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2229" tvg-logo="http://epg.cdntv.online/img/2229.png" tvg-name="Play-x Женский стендап",Play-x Женский стендап
-http://cdntv.online/high/x5i3aj9m7r/2229.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2260" tvg-logo="http://epg.cdntv.online/img/2260.png" tvg-name="Play-x Игра (тнт)",Play-x Игра (тнт)
-http://cdntv.online/high/x5i3aj9m7r/2260.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2219" tvg-logo="http://epg.cdntv.online/img/2219.png" tvg-name="Play-x Импровизаторы",Play-x Импровизаторы
-http://cdntv.online/high/x5i3aj9m7r/2219.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2228" tvg-logo="http://epg.cdntv.online/img/2228.png" tvg-name="Play-x Кинозал 1",Play-x Кинозал 1
-http://cdntv.online/high/x5i3aj9m7r/2228.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2245" tvg-logo="http://epg.cdntv.online/img/2245.png" tvg-name="Play-x Кинозал 10",Play-x Кинозал 10
-http://cdntv.online/high/x5i3aj9m7r/2245.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2244" tvg-logo="http://epg.cdntv.online/img/2244.png" tvg-name="Play-x Кинозал 11",Play-x Кинозал 11
-http://cdntv.online/high/x5i3aj9m7r/2244.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2240" tvg-logo="http://epg.cdntv.online/img/2240.png" tvg-name="Play-x Кинозал 12",Play-x Кинозал 12
-http://cdntv.online/high/x5i3aj9m7r/2240.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2241" tvg-logo="http://epg.cdntv.online/img/2241.png" tvg-name="Play-x Кинозал 13",Play-x Кинозал 13
-http://cdntv.online/high/x5i3aj9m7r/2241.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2242" tvg-logo="http://epg.cdntv.online/img/2242.png" tvg-name="Play-x Кинозал 14",Play-x Кинозал 14
-http://cdntv.online/high/x5i3aj9m7r/2242.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2243" tvg-logo="http://epg.cdntv.online/img/2243.png" tvg-name="Play-x Кинозал 15",Play-x Кинозал 15
-http://cdntv.online/high/x5i3aj9m7r/2243.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2246" tvg-logo="http://epg.cdntv.online/img/2246.png" tvg-name="Play-x Кинозал 16",Play-x Кинозал 16
-http://cdntv.online/high/x5i3aj9m7r/2246.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2247" tvg-logo="http://epg.cdntv.online/img/2247.png" tvg-name="Play-x Кинозал 17",Play-x Кинозал 17
-http://cdntv.online/high/x5i3aj9m7r/2247.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2248" tvg-logo="http://epg.cdntv.online/img/2248.png" tvg-name="Play-x Кинозал 18",Play-x Кинозал 18
-http://cdntv.online/high/x5i3aj9m7r/2248.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2249" tvg-logo="http://epg.cdntv.online/img/2249.png" tvg-name="Play-x Кинозал 19",Play-x Кинозал 19
-http://cdntv.online/high/x5i3aj9m7r/2249.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2232" tvg-logo="http://epg.cdntv.online/img/2232.png" tvg-name="Play-x Кинозал 2",Play-x Кинозал 2
-http://cdntv.online/high/x5i3aj9m7r/2232.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2250" tvg-logo="http://epg.cdntv.online/img/2250.png" tvg-name="Play-x Кинозал 20",Play-x Кинозал 20
-http://cdntv.online/high/x5i3aj9m7r/2250.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2251" tvg-logo="http://epg.cdntv.online/img/2251.png" tvg-name="Play-x Кинозал 21",Play-x Кинозал 21
-http://cdntv.online/high/x5i3aj9m7r/2251.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2252" tvg-logo="http://epg.cdntv.online/img/2252.png" tvg-name="Play-x Кинозал 22",Play-x Кинозал 22
-http://cdntv.online/high/x5i3aj9m7r/2252.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2230" tvg-logo="http://epg.cdntv.online/img/2230.png" tvg-name="Play-x Кинозал 23",Play-x Кинозал 23
-http://cdntv.online/high/x5i3aj9m7r/2230.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2233" tvg-logo="http://epg.cdntv.online/img/2233.png" tvg-name="Play-x Кинозал 3",Play-x Кинозал 3
-http://cdntv.online/high/x5i3aj9m7r/2233.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2234" tvg-logo="http://epg.cdntv.online/img/2234.png" tvg-name="Play-x Кинозал 4",Play-x Кинозал 4
-http://cdntv.online/high/x5i3aj9m7r/2234.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2235" tvg-logo="http://epg.cdntv.online/img/2235.png" tvg-name="Play-x Кинозал 5",Play-x Кинозал 5
-http://cdntv.online/high/x5i3aj9m7r/2235.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2236" tvg-logo="http://epg.cdntv.online/img/2236.png" tvg-name="Play-x Кинозал 6",Play-x Кинозал 6
-http://cdntv.online/high/x5i3aj9m7r/2236.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2237" tvg-logo="http://epg.cdntv.online/img/2237.png" tvg-name="Play-x Кинозал 7",Play-x Кинозал 7
-http://cdntv.online/high/x5i3aj9m7r/2237.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2238" tvg-logo="http://epg.cdntv.online/img/2238.png" tvg-name="Play-x Кинозал 8",Play-x Кинозал 8
-http://cdntv.online/high/x5i3aj9m7r/2238.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2239" tvg-logo="http://epg.cdntv.online/img/2239.png" tvg-name="Play-x Кинозал 9",Play-x Кинозал 9
-http://cdntv.online/high/x5i3aj9m7r/2239.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2222" tvg-logo="http://epg.cdntv.online/img/2222.png" tvg-name="Play-x Между нами",Play-x Между нами
-http://cdntv.online/high/x5i3aj9m7r/2222.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2257" tvg-logo="http://epg.cdntv.online/img/2257.png" tvg-name="Play-x Муз Rock Pop Ballads",Play-x Муз Rock Pop Ballads
-http://cdntv.online/high/x5i3aj9m7r/2257.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2258" tvg-logo="http://epg.cdntv.online/img/2258.png" tvg-name="Play-x Муз Муз Золотой век",Play-x Муз Муз Золотой век
-http://cdntv.online/high/x5i3aj9m7r/2258.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2231" tvg-logo="http://epg.cdntv.online/img/2231.png" tvg-name="Play-x Пограничный",Play-x Пограничный
-http://cdntv.online/high/x5i3aj9m7r/2231.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2224" tvg-logo="http://epg.cdntv.online/img/2224.png" tvg-name="Play-x Последний герой",Play-x Последний герой
-http://cdntv.online/high/x5i3aj9m7r/2224.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2216" tvg-logo="http://epg.cdntv.online/img/2216.png" tvg-name="Play-x Про людей и войну",Play-x Про людей и войну
-http://cdntv.online/high/x5i3aj9m7r/2216.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2225" tvg-logo="http://epg.cdntv.online/img/2225.png" tvg-name="Play-x Русская дорога",Play-x Русская дорога
-http://cdntv.online/high/x5i3aj9m7r/2225.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2215" tvg-logo="https://epg.one/img2/2215.png" tvg-name="Play-x Тайны Чапман",Play-x Тайны Чапман
-http://cdntv.online/high/x5i3aj9m7r/2215.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="2226" tvg-logo="http://epg.cdntv.online/img/2226.png" tvg-name="Play-x Уральские пельмени",Play-x Уральские пельмени
-http://cdntv.online/high/x5i3aj9m7r/2226.m3u8
 #EXTINF:-1 group-title="Кино" tvg-name="Premium",Premium
 http://prokazov.ottolok.net/iptv/R3A7B6MZZFDCUL/11095/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-logo="https://iptvx.one/picons/pro100.png" tvg-name="PRO100",PRO100
@@ -3825,16 +3835,6 @@ https://dash4.antik.sk/live/test_ocko_star/playlist.m3u8
 https://kinowalk.hopto.org/oldclip_live
 #EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-logo="https://lh4.ggpht.com/usGW8vwiQGrEH6OH6kLgVrXAqJlqzcmm1qnkwQ3AnHywhA73Hs8vVOxd1_qfv720y4M" tvg-name="Oldies Hits",Oldies Hits
 https://video07.logicahost.com.br/oldieshits/oldieshits/chunklist.m3u8
-#EXTINF:-1 group-title="Музыка" tvg-id="2221" tvg-logo="http://epg.cdntv.online/img/2221.png" tvg-name="Play-x music Enigmatic",Play-x music Enigmatic
-http://cdntv.online/high/x5i3aj9m7r/2221.m3u8
-#EXTINF:-1 group-title="Музыка" tvg-id="2255" tvg-logo="http://epg.cdntv.online/img/2255.png" tvg-name="Play-x Муз Golden Hits 90s",Play-x Муз Golden Hits 90s
-http://cdntv.online/high/x5i3aj9m7r/2255.m3u8
-#EXTINF:-1 group-title="Музыка" tvg-id="2256" tvg-logo="http://epg.cdntv.online/img/2256.png" tvg-name="Play-x Муз Music 80s",Play-x Муз Music 80s
-http://cdntv.online/high/x5i3aj9m7r/2256.m3u8
-#EXTINF:-1 group-title="Музыка" tvg-id="2259" tvg-logo="http://epg.cdntv.online/img/2259.png" tvg-name="Play-x Муз Old School Hits",Play-x Муз Old School Hits
-http://cdntv.online/high/x5i3aj9m7r/2259.m3u8
-#EXTINF:-1 group-title="Музыка" tvg-id="2254" tvg-logo="http://epg.cdntv.online/img/2254.png" tvg-name="Play-x Муз Блатной Хит",Play-x Муз Блатной Хит
-http://cdntv.online/high/x5i3aj9m7r/2254.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-logo="https://www.lyngsat.com/logo/tv/pp/pmc-royale-ch.png" tvg-name="PMC Royale",PMC Royale
 https://pmcrohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-name="POP World",POP World
