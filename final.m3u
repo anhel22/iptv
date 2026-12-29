@@ -18,7 +18,7 @@ https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="1000" tvg-logo="https://epg.one/img2/1000.png" tvg-name="ОТР",ОТР
 https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_OTR/variant.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="649" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg" tvg-name="ТВЦ",ТВЦ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
+https://rt-ct-bryansk-htlive.cdn.ngenix.net/hls/CH_R04_TVC/variant.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="18" tvg-logo="http://epg.one/img/18.png" tvg-name="РЕН ТВ",РЕН ТВ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/8Z7ZSZ9Y6L4FDM/19404/index.m3u8
 #EXTINF:-1 group-title="Эфирные" tvg-id="2141" tvg-logo="https://epg.one/img2/2141.png" tvg-name="Спас",Спас
@@ -93,8 +93,6 @@ http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/20019/index.m3u8
 http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/2062/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="516" tvg-logo="https://epg.one/img2/516.png" tvg-name=".sci-fi",.sci-fi
 http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/20020/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-name="10 Новокузнецк",10 Новокузнецк
-https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=cTa5paUkUsRWerAc78AGEA&e=2097192869
 #EXTINF:-1 group-title="Кино" tvg-id="no_epg_cinema" tvg-name="1st_witch",1st_witch
 https://kinowalk.hopto.org/witch_live
 #EXTINF:-1 group-title="Кино" tvg-id="323" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png" tvg-name="2x2",2x2
