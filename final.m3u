@@ -1025,6 +1025,8 @@ https://stream.smotrim.ru/hls/fasttv01/playlist_3.m3u8
 https://stream.smotrim.ru/hls3/fasttv02/playlist_3.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="smotrim-100-prazdnik" tvg-name="Смотрим 100% Праздник",Смотрим 100% Праздник
 https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="Smotrim100Serial.ru@SD" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg" tvg-name="Смотрим 100% Сериал",Смотрим 100% Сериал
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="smotrim-100-fakty" tvg-name="Смотрим 100% Факты",Смотрим 100% Факты
 https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="simpleTVFakeEpgId" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSitlkRsNIxfD220VGDeKeJJaXT0KA9xqFJnA&s" tvg-name="Снайпер",Снайпер
@@ -1085,8 +1087,6 @@ http://kinowalk.hopto.org/maldrvsetv_live
 http://s2.00x00.es/11988/index.m3u8?token=541452D7C056
 #EXTINF:-1 group-title="Кино" tvg-name="Фэнтези",Фэнтези
 http://s2.00x00.es/12068/index.m3u8?token=541452D7C056
-#EXTINF:-1 group-title="Кино" tvg-id="chestny-detektiv" tvg-logo="https://adindex.ru/files2/photogallery/2020_11/photo2_286493_smotrim2.jpg.jpg" tvg-name="Smotrim 100% Serial",Smotrim 100% Serial
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:-1 group-title="Кино" tvg-name="Чужой",Чужой
 http://s2.00x00.es/11981/index.m3u8?token=541452D7C056
 #EXTINF:-1 group-title="Кино" tvg-id="2309" tvg-logo="https://abc.doas.top/picons/shokiruyushchee-hd.png" tvg-name="Шокирующее",Шокирующее
@@ -1119,6 +1119,8 @@ https://cdn.ntv.ru/th_serial/tracks-v1a1/playlist.m3u8
 https://bl.rutube.ru/livestream/2814e12b4ef6c528967736441c2e2803/index.m3u8?s=WHeN6C7fs6EevUSjx8TVrg&e=2090767150&scheme=https
 #EXTINF:-1 group-title="Сериалы" tvg-logo="http://kinowalk.hopto.org/static-content/logo/378?unique=2026-08-22+21%3A28%3A56.492108&access_token=5bea9cd4-4510-47f8-a777-089a5aff5df8" tvg-name="ФИЛЬМЫ&СЕРИАЛЫ",ФИЛЬМЫ&СЕРИАЛЫ
 http://kinowalk.hopto.org/w001f-stream_live
+#EXTINF:-1 group-title="Сериалы" tvg-id="chestny-detektiv" tvg-logo="https://adindex.ru/files2/photogallery/2020_11/photo2_286493_smotrim2.jpg.jpg" tvg-name="Смотрим Кино и сериалы",Смотрим Кино и сериалы
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:-1 group-title="Детям" tvg-id="48" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ehuljr.png" tvg-name="48 Cartoon TV Classics",48 Cartoon TV Classics
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8?ads.channel=6591&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&hdnts=st=1794278386~exp=1794299986~acl=!*/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/*!/payload/yupptvott_5_-1_3b6f5839-0b53-aa06-7a80-023047a6357c_US_130.131.231.50_yuppfast_2_channel_48_-1/*~data=yupptvott_5_-1_3b6f5839-0b53-aa06-7a80-023047a6357c_US_130.131.231.50_yuppfast_2_channel_48_-1~hmac=f264adb6370b076682d2ee482121768ec7cdd506908c0b80909e84acfd48e76b&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=KIDS&ads.channel_name=CartoonTVClassics&ads.language=ENG&ads.user=0
 #EXTINF:-1 tvg-id="2011" tvg-logo="https://epg.one/img2/2011.png" group-title="Детям" tvg-name="Ani",Ani
