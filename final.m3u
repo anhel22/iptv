@@ -515,6 +515,8 @@ http://951cfc57.edemist.com/iptv/XKDEFZYLRZADU8/11070/index.m3u8
 http://951cfc57.edemist.com/iptv/XKDEFZYLRZADU8/31722/index.m3u8
 #EXTINF:-1 tvg-id="4781" tvg-logo="https://epg.one/img2/4781.png" group-title="Кино" tvg-name="StrahTV Юнит",StrahTV Юнит
 http://hv8bnhcf.virelloso.top/iptv/R2WLB2WWFM92EF/11071/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="9181" tvg-logo="https://icon.uspeh.my/icon/Sumiko.png" tvg-name="Sumiko",Sumiko
+https://live.uspeh.my/8968/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 group-title="Кино" tvg-name="TCM",TCM
 http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-name="TDM TV - FMC",TDM TV - FMC
@@ -3889,8 +3891,6 @@ http://178.124.153.123:44400/rtg
 https://live.uspeh.my/8173/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 group-title="Познавательные" tvg-id="2187" tvg-logo="https://epg.one/img2/2187.png" tvg-name="Sea TV",Sea TV
 https://seatv.netlinkbroadcaster.com/hls/test.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="9181" tvg-logo="https://icon.uspeh.my/icon/Sumiko.png" tvg-name="Sumiko",Sumiko
-https://live.uspeh.my/8968/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 group-title="Познавательные" tvg-id="texno-24" tvg-logo="https://i.imgur.com/1W6R14o.png" tvg-name="T24",T24
 http://178.134.1.158:8081/t24/index.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-id="terra-inkognita" tvg-name="Terra Incognita",Terra Incognita
