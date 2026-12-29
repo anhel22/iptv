@@ -119,8 +119,6 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/V85KD9ALX5DHSB/9022/inde
 https://bl.rutube.ru/livestream/74bb437ef478a52f42198c50d4241dc7/index.m3u8?s=UuuDf5rrbgydASnE-evu_w&e=2096159005&scheme=https
 #EXTINF:-1 group-title="Кино" tvg-id="no_epg_cinema" tvg-name="Baragozz",Baragozz
 https://kinowalk.hopto.org/baragozz_tv_live
-#EXTINF:-1 group-title="Кино" tvg-id="beetv-movies" tvg-logo="https://cdn.rostelekom-cdn.sbs/picons/cd2f9309663a9e9b.png" tvg-name="BeeTV Movies",BeeTV Movies
-https://cdn.rostelekom-cdn.sbs/live/YffqSjw46ptkWBPs.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="no_epg_cinema" tvg-name="Blockbusters Time",Blockbusters Time
 https://kinowalk.hopto.org/blockbusterstime_live
 #EXTINF:-1 group-title="Кино" tvg-id="1395" tvg-logo="https://icon.uspeh.my/icon/Bollywood%20HD%20orig.png" tvg-name="Bollywood",Bollywood
@@ -155,6 +153,8 @@ http://s2.00x00.es/21189/index.m3u8?token=541452D7C056
 http://s2.00x00.es/21188/index.m3u8?token=541452D7C056
 #EXTINF:-1 group-title="Кино" tvg-name="CINEX СССР",CINEX СССР
 http://s2.00x00.es/21190/index.m3u8?token=541452D7C056
+#EXTINF:-1 group-title="Кино" tvg-name="CINEX Триллер",CINEX Триллер
+http://s2.00x00.es/21181/index.m3u8?token=541452D7C056
 #EXTINF:-1 group-title="Кино" tvg-name="CINEX Ужасы",CINEX Ужасы
 http://s2.00x00.es/21183/index.m3u8?token=541452D7C056
 #EXTINF:-1 group-title="Кино" tvg-name="CINEX Фантастика",CINEX Фантастика
