@@ -467,8 +467,6 @@ https://kinowalk.hopto.org/serial4u_live
 http://kinowalk.hopto.org/serialtv_live
 #EXTINF:-1 group-title="Кино" tvg-name="SeriesTV",SeriesTV
 http://s2.00x00.es/10319/index.m3u8?token=541452D7C056
-#EXTINF:-1 group-title="Кино" tvg-id="Smotrim100Serial.ru@SD" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg" tvg-name="Smotrim 100% Serial",Smotrim 100% Serial
-https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="2145" tvg-logo="https://iptvx.one/picons/star-cinema.png" tvg-name="Star Cinema",Star Cinema
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=3392
 #EXTINF:-1 tvg-id="3328" tvg-logo="https://epg.one/img2/3328.png" group-title="Кино" tvg-name="Star Cinema Россия",Star Cinema Россия
@@ -747,6 +745,8 @@ https://streaming.thestream.cyou/live/44-req_offset_28000000-req_window_0-1k_v5.
 http://951cfc57.edemist.com/iptv/XKDEFZYLRZADU8/911/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="2174" tvg-logo="https://epg.one/img2/2174.png" tvg-name="Дорама",Дорама
 http://109.248.236.51/dorama/video.m3u8
+#EXTINF:-1 group-title="Кино" tvg-name="Драматические",Драматические
+https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=LqUSu-V3t84R53twCSs0Jw&e=2098140966&scheme=https
 #EXTINF:-1 group-title="Кино" tvg-name="Дума ТВ",Дума ТВ
 http://c91a0ddc.edemist.com/iptv/SPVHTAGZY6ZM7C/5052/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="2019" tvg-logo="https://epg.one/img2/2019.png" tvg-name="Душевное",Душевное
@@ -883,8 +883,6 @@ https://bl.rutube.ru/livestream/f372aa2aff09518d050ecdf70956012c/index.m3u8?s=-7
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/V85KD9ALX5DHSB/2034/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-name="ЛТВ Люберцы",ЛТВ Люберцы
 https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=cY-CjwEVHcIm6bU38AMKPw&e=2097192852
-#EXTINF:-1 group-title="Кино" tvg-id="no_epg_cinema" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-02/f3/6a/f36a09e79444ed3436bfd55907095b31.jpg?width=200" tvg-name="Лучшие Драматические Фильмы",Лучшие Драматические Фильмы
-https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=BdVnPewbFJQHueu_kw9tfw&e=2096159003&scheme=https
 #EXTINF:-1 group-title="Кино" tvg-id="no_epg_cinema" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-30/ca/a5/caa5c9301410d6df8f8b27998305f9eb.jpg?width=200" tvg-name="Лучшие Комедийные Фильмы",Лучшие Комедийные Фильмы
 https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=9svWJwxS6m7hc8Avq682XA&e=2096158992&scheme=https
 #EXTINF:-1 group-title="Кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-16/f2/a1/f2a151d0db8fb9133140c3f9ad661f87.jpg?width=500" tvg-name="ЛУЧШИЕ КРИМИНАЛЬНЫЕ ФИЛЬМЫ",ЛУЧШИЕ КРИМИНАЛЬНЫЕ ФИЛЬМЫ
@@ -1087,6 +1085,8 @@ http://kinowalk.hopto.org/maldrvsetv_live
 http://s2.00x00.es/11988/index.m3u8?token=541452D7C056
 #EXTINF:-1 group-title="Кино" tvg-name="Фэнтези",Фэнтези
 http://s2.00x00.es/12068/index.m3u8?token=541452D7C056
+#EXTINF:-1 group-title="Кино" tvg-id="chestny-detektiv" tvg-logo="https://adindex.ru/files2/photogallery/2020_11/photo2_286493_smotrim2.jpg.jpg" tvg-name="Smotrim 100% Serial",Smotrim 100% Serial
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:-1 group-title="Кино" tvg-name="Чужой",Чужой
 http://s2.00x00.es/11981/index.m3u8?token=541452D7C056
 #EXTINF:-1 group-title="Кино" tvg-id="2309" tvg-logo="https://abc.doas.top/picons/shokiruyushchee-hd.png" tvg-name="Шокирующее",Шокирующее
@@ -1119,8 +1119,6 @@ https://cdn.ntv.ru/th_serial/tracks-v1a1/playlist.m3u8
 https://bl.rutube.ru/livestream/2814e12b4ef6c528967736441c2e2803/index.m3u8?s=WHeN6C7fs6EevUSjx8TVrg&e=2090767150&scheme=https
 #EXTINF:-1 group-title="Сериалы" tvg-logo="http://kinowalk.hopto.org/static-content/logo/378?unique=2026-08-22+21%3A28%3A56.492108&access_token=5bea9cd4-4510-47f8-a777-089a5aff5df8" tvg-name="ФИЛЬМЫ&СЕРИАЛЫ",ФИЛЬМЫ&СЕРИАЛЫ
 http://kinowalk.hopto.org/w001f-stream_live
-#EXTINF:-1 group-title="Сериалы" tvg-id="chestny-detektiv" tvg-logo="https://adindex.ru/files2/photogallery/2020_11/photo2_286493_smotrim2.jpg.jpg" tvg-name="Смотрим Кино и сериалы",Смотрим Кино и сериалы
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:-1 group-title="Детям" tvg-id="48" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ehuljr.png" tvg-name="48 Cartoon TV Classics",48 Cartoon TV Classics
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8?ads.channel=6591&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&hdnts=st=1794278386~exp=1794299986~acl=!*/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/*!/payload/yupptvott_5_-1_3b6f5839-0b53-aa06-7a80-023047a6357c_US_130.131.231.50_yuppfast_2_channel_48_-1/*~data=yupptvott_5_-1_3b6f5839-0b53-aa06-7a80-023047a6357c_US_130.131.231.50_yuppfast_2_channel_48_-1~hmac=f264adb6370b076682d2ee482121768ec7cdd506908c0b80909e84acfd48e76b&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=KIDS&ads.channel_name=CartoonTVClassics&ads.language=ENG&ads.user=0
 #EXTINF:-1 tvg-id="2011" tvg-logo="https://epg.one/img2/2011.png" group-title="Детям" tvg-name="Ani",Ani
@@ -4479,8 +4477,6 @@ http://iyh5mlxw.klaipedalt.org/iptv/H9APP9BNY3LCP8/7144/index.m3u8
 http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Прочее" tvg-id="1412" tvg-logo="http://epg.cdntv.online/img/1412.png" tvg-name="Al Sunnah",Al Sunnah
 http://u.vipl.one/high/67ik3twp8x/1412.m3u8
-#EXTINF:-1 group-title="Прочее" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-02/f3/6a/f36a09e79444ed3436bfd55907095b31.jpg?width=500" tvg-name="APPLE TV+ WOMAN'S STORIES",APPLE TV+ WOMAN'S STORIES
-https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=Xjb5m-V_rhgqpU1n8eIFaA&e=2088007858&scheme=https
 #EXTINF:-1 group-title="Прочее" tvg-id="no_epg_music" tvg-logo="https://i.ibb.co/20pmqjbc/image-20.png" tvg-name="Arena Djs Web",Arena Djs Web
 https://stmv8.samcast.com.br/arenajs/arenajs/playlist.m3u8
 #EXTINF:-1 group-title="Прочее" tvg-id="arxyz24" tvg-logo="https://i.imgur.com/blAtdkJ.png" tvg-name="Arkhyz 24",Arkhyz 24
